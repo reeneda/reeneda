@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/Project%20Management-17324D?style=flat-square" alt="Project Management" /> <img src="https://img.shields.io/badge/IT%20Planning-17324D?style=flat-square" alt="IT Planning" /> <img src="https://img.shields.io/badge/Data%20Quality-17324D?style=flat-square" alt="Data Quality" /> <img src="https://img.shields.io/badge/AI%20Service-17324D?style=flat-square" alt="AI Service" />
 
-전자공학 전공 · SSAFY 15기 Python 트랙
+한양대학교 ERICA 전자공학 전공 · SSAFY 15기 Python 트랙
 
 [Projects](#projects) · [Experience](#work-experience) · [Skills](#skills--tools) · [Awards](#awards)
 
@@ -132,7 +132,7 @@ SAP 기반 판매·매출 데이터 관리와 월별 마감, 공식 인스타그
 
 ## Education & Certifications
 
-- **전자공학부 졸업**
+- **한양대학교 ERICA 전자공학부 졸업**
 - **삼성 청년 SW·AI 아카데미 · SSAFY 15기 Python 트랙** | 2026.01–현재
 - **ADsP** · 데이터분석 준전문가
 - **TOEIC Speaking IH** · 140
