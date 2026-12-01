@@ -134,7 +134,7 @@ SAP 기반 판매·매출 데이터 관리와 월별 마감, 공식 인스타그
 - **한양대학교 ERICA 전자공학부 졸업**
 - **삼성 청년 SW·AI 아카데미 · SSAFY 15기 Python 트랙** | 2026.01–현재
 - **ADsP** · 데이터분석 준전문가
-- **TOEIC Speaking IH** · 140
+- **TOEIC Speaking IH**
 
 <details>
 <summary>Activities & Leadership</summary>
