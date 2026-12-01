@@ -34,7 +34,7 @@
   팀장 · PM / 공통 프로젝트 우수상
 - **HWABUN** · 2026.08–10  
   팀장 · PM · 프론트엔드 보조 / 특화 프로젝트 최우수상
-- **[NEWLEARN](https://github.com/a102-NEWLEARN/NEW-LEARN)** · 2026.10–11  
+- **NEWLEARN** · 2026.10–11  
   Backend Developer · 서비스 기획 참여 / 자율 프로젝트 우수상
 
 ### ROADY
