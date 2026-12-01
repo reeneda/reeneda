@@ -76,7 +76,6 @@ Python · SQL · Apache Kafka · Apache Spark · Data Warehouse · Jira · GitLa
 - **기획·협업 기여** · 요구사항·ERD·API 명세 검토 및 정리, Jira 기반 API 업무 분담·관리, 서비스 기획 참여, 중간 발표 PPT 총괄
 - **팀 성과** · 사용자 설문 **166명**, 실제 서비스 기사 약 **11만 건** 활용, 기사 마인드맵 **14,493건** 생성, **15분 주기** 신규 기사 수집·분석
 
-[Repository](https://github.com/a102-NEWLEARN/NEW-LEARN) · [Timeline Contribution](https://github.com/a102-NEWLEARN/NEW-LEARN/commit/709f62c6c994aeb07a305c9eb6b93e172fe98eeb) · [Bookmark Contribution](https://github.com/a102-NEWLEARN/NEW-LEARN/commit/3552123407e43f967e472d0eb3afac66a9a8ee16)
 
 <details>
 <summary>Team Technology Environment</summary>
