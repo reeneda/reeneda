@@ -149,10 +149,3 @@ SAP 기반 판매·매출 데이터 관리와 월별 마감, 공식 인스타그
 [GitHub 활동·기여도 확인](https://github.com/reeneda) · [공개 저장소](https://github.com/reeneda?tab=repositories)
 
 최신 활동 통계와 기여도 달력은 GitHub 프로필에서 확인할 수 있습니다.
-
-**Selected Contributions** · NEWLEARN 공개 커밋
-
-- [이슈 헤더·사건 타임라인 조회](https://github.com/a102-NEWLEARN/NEW-LEARN/commit/709f62c6c994aeb07a305c9eb6b93e172fe98eeb)
-- [기사 북마크·회원별 저장 상태 조회](https://github.com/a102-NEWLEARN/NEW-LEARN/commit/3552123407e43f967e472d0eb3afac66a9a8ee16)
-- [회원 정보 조회·관심 분야 변경](https://github.com/a102-NEWLEARN/NEW-LEARN/commit/54dc5a53e565f417a46ce6b604073f8edf605efe)
-
