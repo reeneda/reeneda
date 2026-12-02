@@ -1,6 +1,6 @@
 <div align="center">
 
-# Harin Kang · 강하린
+# Hareen Kang · 강하린
 
 ### Project Manager · IT Planning · Service Planning
 
